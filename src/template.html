@@ -7,16 +7,18 @@
     <meta name="description" content="Interactive shopping list" />
     <link
       rel="shortcut icon"
-      href="./favicon/icons8-shop-32.png"
-      type="image/x-icon"
+      href="./icons/favicon.png"
+      type="image/png"
     />
-    <link rel="stylesheet" href="./css/main.css" />
-    <link rel="stylesheet" href="./css/header.css" />
-    <link rel="stylesheet" href="./css/dialogs.css" />
-    <script type="module" src="./index.js"></script>
-    <title>Lista de Compras</title>
+    <meta name="theme-color" content="#333138">
+    <meta name="MobileOptimized" content="width">
+    <meta name="HandheldFriendly" content="true">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="./icons/icon_512.png">
+    <link rel="apple-touch-startup-image" href="./icons/icon_512.png">
+    <link rel="manifest" href="./manifest.json">
   </head>
-
   <body>
     <div class="container" data-container="main">
       <header class="container__header dark-bg">
@@ -67,10 +69,11 @@
         <section class="container__main-list" data-container="list">
           <!-- template to add new items -->
           <template data-template="new-item">
-            <link rel="stylesheet" href="./web-components/item/item.css" />
-            <p data-item="name"></p>
-            <span data-item="price"></span>
-            <span data-item="delete">❌</span>
+            <div part="item-container">
+              <p data-item="name" part="item-name"></p>
+              <span data-item="price" part="item-price"></span>
+              <span data-item="delete" part="delete-item">❌</span>
+            </div>
           </template>
         </section>
       </main>

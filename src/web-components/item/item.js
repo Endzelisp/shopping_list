@@ -3,6 +3,7 @@ import { renderTotalUSD } from "../../modules/custom-events.js";
 import { mainContainer, newItemTemplate } from "../../modules/ui.js";
 import * as Local from "../../modules/localstorage-management.js";
 import { roundToTwo } from "../../modules/utility-functions.js";
+import "./new-item.css"
 
 const CURRENCY_TYPE = {
   USD: "usd",
